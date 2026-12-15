@@ -2,6 +2,12 @@
 
 All notable changes to `undraw` will be documented in this file
 
+## Unreleased
+
+### Deprecated
+
+- This package is abandoned and no longer maintained. The unDraw API (`/api/illustrations`) no longer exists and the unDraw license no longer allows automated downloading or redistribution of the illustrations in packs.
+
 ## 4.2.0 - 2025-07-14
 
 ### Added
