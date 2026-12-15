@@ -11,6 +11,7 @@
     ],
     "homepage": "https://github.com/maartenpaauw/undraw",
     "type": "library",
+    "abandoned": true,
     "authors": [
         {
             "name": "Maarten Paauw",
